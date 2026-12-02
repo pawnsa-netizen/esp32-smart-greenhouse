@@ -1,6 +1,6 @@
 # ESP32 Smart Greenhouse
 
-An ESP32 greenhouse controller with two modes, simulated in Wokwi. In manual mode, a Node-RED dashboard sends MQTT commands to control the fan, pump, grow light, and window. In automatic mode, the ESP32 controls them locally using temperature, humidity, soil moisture, ambient light, and water level.
+This ESP32 greenhouse controller uses FreeRTOS and runs in Wokwi. It reads temperature, humidity, soil moisture, ambient light, and tank water level. In automatic mode, it uses those readings to run the fan, pump, grow light, and window. In manual mode, you can control each one from a Node-RED dashboard over MQTT.
 
 ![Wokwi simulation showing the ESP32, sensors, relays, window servo, and OLED during the original automatic-mode trial](docs/simulation.png)
 
@@ -8,8 +8,9 @@ An ESP32 greenhouse controller with two modes, simulated in Wokwi. In manual mod
 
 Developed by **Nima Taraghi and Mahsa Panjehbashi**. [Nima’s repository](https://github.com/nimataraghii/smart-greenhouse-esp32-wokwi-mqtt) contains the earlier GitHub upload of our team project.
 
-## Try the automatic controller
+## The automatic controller
 
+To try the automatic controller:
 1. Open this folder in VS Code with PlatformIO IDE and Wokwi installed. Activate Wokwi for VS Code if prompted.
 2. Run **PlatformIO: Build** or, from a PlatformIO terminal, run `pio run -e esp32dev`.
 3. Run **Wokwi: Start Simulator** from the command palette. The OLED starts in manual mode. Press and release the green button to switch to automatic.
@@ -18,7 +19,7 @@ Developed by **Nima Taraghi and Mahsa Panjehbashi**. [Nima’s repository](https
 
 Local simulation works with the default configuration. To add remote controls and live charts, follow the [dashboard setup](docs/dashboard.md).
 
-## What the controller decides
+## Controller decision logic
 
 | Output | Automatic rule |
 | --- | --- |
@@ -29,9 +30,9 @@ Local simulation works with the default configuration. To add remote controls an
 
 The 5 cm alarm and the 10 cm irrigation threshold serve different purposes. At 8 cm the dashboard can show **Running** while automatic irrigation stays off.
 
-## Check the logic on Linux
+## Run on Linux
 
-A C++ compiler is enough to run the controller checks. From the repository root:
+To check on Linux, a C++ compiler is enough to run the controller checks. From the repository root:
 
 ```sh
 g++ -std=c++11 -Wall -Wextra -Iinclude tests/control.cpp -o /tmp/greenhouse-check
