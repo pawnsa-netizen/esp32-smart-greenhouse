@@ -1,11 +1,12 @@
-# ESP32 smart greenhouse
+# ESP32 Smart Greenhouse
 
-A simulated greenhouse with two ways to operate it. In manual mode, a Node-RED dashboard controls the fan, pump, grow light and window over MQTT. In automatic mode, the ESP32 makes those decisions locally from five environmental readings.
+An ESP32 greenhouse controller with two modes, simulated in Wokwi. In manual mode, a Node-RED dashboard sends MQTT commands to control the fan, pump, grow light, and window. In automatic mode, the ESP32 controls them locally using temperature, humidity, soil moisture, ambient light, and water level.
 
-![Wokwi circuit from the original automatic-mode trial, showing the ESP32, sensors, relays, servo and OLED](docs/simulation.png)
+![Wokwi simulation showing the ESP32, sensors, relays, window servo, and OLED during the original automatic-mode trial](docs/simulation.png)
 
-**Course project · June 2025 · Amirkabir University of Technology**  
-Original project by **Nima Taraghi and Mahsa Panjehbashi** for Cyber-Physical Systems. This edition includes revised firmware and an English engineering report. Both screenshots come from the original Wokwi demonstration.
+**Cyber-Physical Systems course project · June 2025 · Amirkabir University of Technology**
+
+Developed by **Nima Taraghi and Mahsa Panjehbashi**. [Nima’s repository](https://github.com/nimataraghii/smart-greenhouse-esp32-wokwi-mqtt) contains the earlier GitHub upload of our team project. This portfolio edition includes revised firmware, controller tests, and an English engineering report. Both screenshots come from the original Wokwi demonstration.
 
 ## Try the automatic controller
 
