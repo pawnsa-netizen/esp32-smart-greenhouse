@@ -4,9 +4,9 @@ An ESP32 greenhouse controller with two modes, simulated in Wokwi. In manual mod
 
 ![Wokwi simulation showing the ESP32, sensors, relays, window servo, and OLED during the original automatic-mode trial](docs/simulation.png)
 
-**Cyber-Physical Systems course project · June 2025 · Amirkabir University of Technology**
+**Cyber-Physical Systems course project - June 2025 - Amirkabir University of Technology**
 
-Developed by **Nima Taraghi and Mahsa Panjehbashi**. [Nima’s repository](https://github.com/nimataraghii/smart-greenhouse-esp32-wokwi-mqtt) contains the earlier GitHub upload of our team project. This portfolio edition includes revised firmware, controller tests, and an English engineering report. Both screenshots come from the original Wokwi demonstration.
+Developed by **Nima Taraghi and Mahsa Panjehbashi**. [Nima’s repository](https://github.com/nimataraghii/smart-greenhouse-esp32-wokwi-mqtt) contains the earlier GitHub upload of our team project.
 
 ## Try the automatic controller
 
