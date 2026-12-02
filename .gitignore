@@ -1,0 +1,4 @@
+.pio/
+.vscode/
+include/settings.h
+.DS_Store
