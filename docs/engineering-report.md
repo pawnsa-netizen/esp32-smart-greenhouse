@@ -55,5 +55,3 @@ The revised firmware gives one task ownership of MQTT. It passes manual commands
 Irrigation now uses elapsed time. After a full pulse, another pulse requires a fresh qualifying sample. A missing echo suppresses the water-level publication, reports a sensor fault and stops automatic irrigation. Manual pump commands remain under operator control. The light maps 100% to 255 on the eight-bit PWM output. The debounced button measures the length of the press on release. Changing mode clears previous outputs before the new mode takes control.
 
 The original client used TLS with server verification disabled. The revised client takes a broker hostname, credentials and trusted root certificate from local settings. It waits for time synchronization before connecting. The ESP32 continues servicing MQTT in automatic mode and discards manual commands received in that mode.
-
-**Verification scope.** The Linux C++ checks exercise the revised control logic. The figures and end-to-end observations above belong to the June 2025 submission. A fresh ESP32 build, simulator session and broker-to-dashboard run are still to be verified for this edition.
